@@ -4,7 +4,7 @@ Check a location in Baku before you sign the lease.
 
 **Status: in development. Not launched, no public demo yet.** The source code is private.
 
-![Result of a location check](media/result.png)
+![Overview dashboard](media/overview.png)
 
 ## What it does
 - Counts mapped businesses and direct competitors within 250 m, 500 m and 1 km of a point
@@ -16,7 +16,7 @@ Check a location in Baku before you sign the lease.
 It has no footfall data and no company's real revenue. Customer numbers are assumptions you should test. Map data is volunteer-collected and incomplete.
 
 ## Walkthrough
-[Watch the 40-second demo](media/demo.mp4) (recorded from the app running locally, with a test account).
+[Watch the demo](media/demo.mp4) (recorded from the app running locally, with a test account).
 
 | Landing page | Area finder | Map | Report |
 |---|---|---|---|
@@ -28,3 +28,5 @@ Node.js and its built-in SQLite with no server packages, plain JavaScript in the
 Map data © OpenStreetMap contributors, available under the [Open Database Licence](https://opendatacommons.org/licenses/odbl/).
 
 Text and screenshots © 2026 Wali Lambert. All rights reserved.
+
+Photos in the screenshots come from Wikimedia Commons and Openverse under free licences (CC0, CC BY, CC BY-SA); the running site credits each author. Map © OpenStreetMap contributors.
